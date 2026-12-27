@@ -1,0 +1,51 @@
+{
+  "wallet_2024_pct": 77.0,
+  "banked_2024_pct": 22.0,
+  "wallet_to_banked_ratio": 3.5,
+  "wallet_banked_gap_pp": 55.0,
+  "daily_use_multiple": 4.75,
+  "indicators": [
+    {
+      "indicator": "Registered mobile money wallet",
+      "share_2020_pct": 60.0,
+      "share_2024_pct": 77.0,
+      "change_pp": 17.0
+    },
+    {
+      "indicator": "Banked",
+      "share_2020_pct": 22.0,
+      "share_2024_pct": 22.0,
+      "change_pp": 0.0
+    },
+    {
+      "indicator": "Formally financially included",
+      "share_2020_pct": 77.0,
+      "share_2024_pct": 92.0,
+      "change_pp": 15.0
+    },
+    {
+      "indicator": "Uses digital financial services",
+      "share_2020_pct": 30.0,
+      "share_2024_pct": 73.0,
+      "change_pp": 43.0
+    },
+    {
+      "indicator": "Uses mobile money daily",
+      "share_2020_pct": 4.0,
+      "share_2024_pct": 19.0,
+      "change_pp": 15.0
+    },
+    {
+      "indicator": "Uses mobile money weekly",
+      "share_2020_pct": 13.0,
+      "share_2024_pct": 21.0,
+      "change_pp": 8.0
+    },
+    {
+      "indicator": "Financially included (formal or informal)",
+      "share_2020_pct": 93.0,
+      "share_2024_pct": 96.0,
+      "change_pp": 3.0
+    }
+  ]
+}
